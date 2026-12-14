@@ -1,0 +1,261 @@
+@font-face {
+    font-family: "MontserratAlternates";
+    src: url("Montserrat/MontserratAlternates-Bold.ttf");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "MontserratAlternate";
+    src: url("Montserrat/MontserratAlternates-Regular.ttf");
+}
+
+.page-header {
+    background-color: rgb(248, 240, 232);
+    padding: 1rem 4rem 2rem 7rem;
+
+}
+
+:root {
+    --primary: red;
+    --daveys-grey: #4d4d4d;
+    --background: rgb(248, 240, 232);
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1rem;
+    height: 4rem;
+
+}
+
+.left {
+    font-family: "MontserratAlternates";
+    font-size: 1rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;
+    align-items: center;
+    padding-top: 1.5rem;
+    width: 45%;
+}
+
+.left a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: color 0.2s ease;
+    transform: 0.2s ease;
+}
+
+.left a:hover {
+    text-decoration: underline;
+}
+
+.left .logo {
+    margin-right: 3rem;
+}
+
+.left .logo:hover {
+    transform: rotate(-4deg);
+    scale:(1.05);
+}
+
+.left a:hover,
+.left a:focus-visible {
+    color: var(--primary);
+    transform: translateY(-2px);
+    outline: none;
+}
+
+.right button {
+    font-family: "MontserratAlternates";
+    /* padding-top: 3rem; */
+    font-size: 1rem;
+}
+
+.right {
+    padding-top: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.btn-recent {
+    border: 3px black solid;
+    border-radius: 10px;
+    background-color: white;
+    padding: 0.75rem 1.25rem;
+}
+
+.btn-subscribe {
+    /* border: 1px black solid; */
+    border-radius: 9px;
+    background-color: black;
+    color: white;
+    padding: 0.75rem 1.25rem;
+    box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.25);
+
+}
+
+.cover {
+    max-width: 350;
+    width: 50%;
+    display: block;
+}
+
+.heading-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding-top: 5rem;
+    margin-right: 3rem;
+    gap: 5rem;
+}
+
+.big-heading {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+.sub-heading-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* gap: 5rem; */
+    font-family: "MontserratAlternates";
+    color: var(--primary)
+}
+
+.sub-heading-container button {
+    font-family: "MontserratAlternates";
+    padding: 0.4rem 0.5rem 0.5rem 0.5rem;
+    align-self: center;
+    border-radius: 5px;
+    border-color: var(--primary);
+    background-color: rgb(247, 240, 233);
+    color: var(--primary)
+}
+
+.section-heading-container {
+    font-family: "MontserratAlternates";
+}
+
+
+.title {
+    padding-bottom: 1.3rem;
+    border-bottom: 2px solid black;
+}
+
+.sub-title {
+    /* font-weight: 500; */
+    color: var(--daveys-grey);
+    font-size: 1.01rem;
+    line-height: 1.7;
+    margin: 1.5rem 0;
+    max-width: 100%;
+    /* don't let it shrink */
+}
+
+
+.sub-title,
+.date {
+    font-family: "MontserratAlternates";
+    font-weight: 400;
+    /* color: var(--space-grey) */
+    color: var(--daveys-grey)
+}
+
+.hosts-image {
+    width: 60px;
+    border-radius: 40%;
+    object-fit: cover;
+    display: inline;
+    justify-content: center;
+    align-items: center;
+    padding-top: 1rem;
+}
+
+.host-avatar {
+    display: flex;
+    margin-top: 1rem;
+    padding-bottom: 2rem;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.author {
+    display: flex;
+    align-items: center;
+}
+
+.person,
+.date {
+    margin: 0;
+    align-items: center;
+}
+
+.btn-listen .minutes {
+    color: var(--primary);
+}
+
+.btn-host {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    padding-top: 1.3rem;
+    margin-top: 0.8rem;
+    border-radius: 5px;
+
+}
+
+.btn-host button {
+    font-family: "MontserratAlternates";
+    box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.25);
+
+}
+
+/* button .btn:hover,
+button .btn:focus-visible{
+    box-shadow: 3px 3px 0 rgba(0,0,0,0.25);
+    outline: none; 
+/* } */ 
+
+.btn-listen {
+    background-color: var(--background);
+    font-family: "MontserratAlternates";
+    border: 3px black solid;
+    border-radius: 10px;
+    padding: 0.5rem 0.25rem 0.5rem 0.25rem;
+    align-items: center;
+}
+
+.tags{
+    font-family: "MontserratAlternates";
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-top: 4rem;
+    margin-bottom: 14rem;
+}
+
+.tags .label{
+    margin-left: 2rem;
+    font-size: 0.9rem;
+    color: var(--daveys-grey);
+}
+
+.tags .tag-name{
+    border: 1.5px solid var(--daveys-grey);
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-size: 0.9rem;
+    color: var(--daveys-grey);
+    font-weight: 400;
+}
